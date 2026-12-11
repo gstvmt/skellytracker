@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Fork do SkellyTracker com um tracker de AprilTags** (`skellytracker/trackers/apriltag_tracker/`), usado como submódulo pelo [fork do FreeMoCap para captura de marcadores](https://github.com/gstvmt/freemocap/tree/feat/apriltag-test). A explicação da adaptação e a instalação estão no README de lá. A adaptação está na branch `feature/apriltag-integration`. O README original continua abaixo.
+
+---
+
 # skellytracker
 
 The tracking backend for freemocap. Collects different pose estimation tools and aggregates them using a consistent API. Can run pose estimation on images, webcams, and videos.
