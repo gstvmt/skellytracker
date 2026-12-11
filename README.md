@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> **Fork do SkellyTracker com um tracker de AprilTags** (`skellytracker/trackers/apriltag_tracker/`), usado como submódulo pelo [fork do FreeMoCap para captura de marcadores](https://github.com/gstvmt/freemocap/tree/feat/apriltag-test). A explicação da adaptação e a instalação estão no README de lá. A adaptação está na branch `feature/apriltag-integration`. O README original continua abaixo.
+> **Fork do SkellyTracker com um tracker de AprilTags** (`skellytracker/trackers/apriltag_tracker/`), usado como submódulo pelo [fork do FreeMoCap para captura de marcadores](https://github.com/gstvmt/freemocap/tree/feat/apriltag-test). A explicação da adaptação e a instalação estão no README de lá. A adaptação está na branch `feature/apriltag-integration`, desenvolvida por Gustavo Mota Barros e Lucas Reis das Chagas e modificada em abril de 2026 (código) e dezembro de 2026 (documentação). O README original continua abaixo.
 
 ---
 
